@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="kmbox tester/kmbox tester.vcxproj" Id="0ef87eef-3995-49cd-86f9-e2e4e7edb158" />
+</Solution>
