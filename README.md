@@ -56,6 +56,8 @@ If you just want to test your KMBox without installing developer tools:
 
 ## Diagnostics Explained
 
+![Diagnostics](diagnostics.png)
+
 This tool is specifically useful for **DMA (Direct Memory Access)** setups. By using the **Professional Diagnostics (Option 4)**, you can verify if your network configuration is optimized for low-latency execution.
 
 | Metric | Target | Description |
