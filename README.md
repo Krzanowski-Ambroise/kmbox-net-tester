@@ -4,7 +4,9 @@ A high-performance C# (.NET 8.0) application designed to test and diagnose **KMB
 
 Developed by **Ambroise**.
 
-## ⬇️ Download & Quick Start (Non-Developers)
+![Preview](preview.png)
+
+## Download & Quick Start (Non-Developers)
 
 If you just want to test your KMBox without installing developer tools:
 
@@ -14,7 +16,7 @@ If you just want to test your KMBox without installing developer tools:
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Official Protocol Support**: Implements the official C++ packet structure (72 bytes) and OpCodes (`0xaf3c2828`, `0xaede7345`).
 - **Professional Diagnostics**:
@@ -30,13 +32,13 @@ If you just want to test your KMBox without installing developer tools:
   - **Local IP Binding**: Ensures correct network interface selection for low-latency responses.
   - **Config Persistence**: Automatically saves your last successful configuration.
 
-## 🛠️ Requirements
+## Requirements
 
 - **.NET 8.0 SDK**
 - **KMBox NET Hardware** (connected via Ethernet)
 - **Windows OS** (Firewall must be configured or disabled to allow UDP responses)
 
-## 📥 Installation & Usage
+## Installation & Usage
 
 1. **Clone the repository**:
    ```powershell
@@ -52,7 +54,7 @@ If you just want to test your KMBox without installing developer tools:
    - **UUID/MAC**: Enter the ID displayed on your hardware.
    - **Local IP**: Enter the IP of your PC's Ethernet card (e.g., `192.168.2.100`).
 
-## 📊 Diagnostics Explained
+## Diagnostics Explained
 
 This tool is specifically useful for **DMA (Direct Memory Access)** setups. By using the **Professional Diagnostics (Option 4)**, you can verify if your network configuration is optimized for low-latency execution.
 
@@ -62,9 +64,9 @@ This tool is specifically useful for **DMA (Direct Memory Access)** setups. By u
 | **Jitter** | < 0.5ms | Consistency of the network transmission. |
 | **Packet Loss** | 0% | Reliability of the UDP stream. |
 
-## ⚖️ Legal Disclaimer
+## Legal Disclaimer
 
 This tool is for educational and diagnostic purposes only. The developers are not responsible for any misuse of this software in online gaming environments.
 
 ---
-**Made with ❤️ by Ambroise**
+**Made with by Ambroise**
