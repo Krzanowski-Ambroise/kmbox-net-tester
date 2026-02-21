@@ -8,7 +8,7 @@ Developed by **Ambroise**.
 
 If you just want to test your KMBox without installing developer tools:
 
-1. Go to the **[Releases](https://github.com/your-username/kmbox-tester/releases)** section.
+1. Go to the **[Releases](https://github.com/Krzanowski-Ambroise/kmbox-net-tester/releases)** section.
 2. Download the latest `KMBoxTester.exe`.
 3. Run it directly! (No installation required).
 
@@ -40,7 +40,7 @@ If you just want to test your KMBox without installing developer tools:
 
 1. **Clone the repository**:
    ```powershell
-   git clone https://github.com/your-username/kmbox-tester.git
+   git clone https://github.com/Krzanowski-Ambroise/kmbox-net-tester.git
    ```
 2. **Run the application**:
    ```powershell
